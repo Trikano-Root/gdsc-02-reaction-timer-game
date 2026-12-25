@@ -2,6 +2,8 @@
 
 This is how I built a reaction timer game on Arduino Uno. It has one LED and one button. The LED turns on after a random wait, and the game measures how long I take to press the button.
 
+![Circuit diagram](circuit.png)
+
 ## Aim
 
 To build a game that measures reaction time in milliseconds, catches and penalises early presses, rates each attempt and keeps the best time.
